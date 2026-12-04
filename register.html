@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Student Club Portal - Registration</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="wrapper">
+
+	<!-- ===== HEADER ===== -->
+	<div id="header">
+		<h1>Student Club Portal</h1>
+		<p class="tagline">Learn, Connect and Grow Together</p>
+	</div>
+
+	<!-- ===== NAVIGATION ===== -->
+	<div id="nav">
+		<a href="index.html">Home</a>
+		<a href="about.html">About Us</a>
+		<a href="clubs.html">Clubs</a>
+		<a href="register.html" class="active">Register</a>
+	</div>
+
+	<!-- ===== REGISTRATION FORM ===== -->
+	<div class="section">
+		<h2>Student Registration</h2>
+		<p class="center-text">Fill in the form below to join a club. All fields marked * are required.</p>
+
+		<form id="register-form">
+			<table class="form-table">
+
+				<!-- Full Name: text input -->
+				<tr>
+					<td><label for="fullname">Full Name *</label></td>
+					<td><input type="text" id="fullname" name="fullname" required></td>
+				</tr>
+
+				<!-- Registration Number: text input -->
+				<tr>
+					<td><label for="regno">Registration Number *</label></td>
+					<td><input type="text" id="regno" name="regno" required></td>
+				</tr>
+
+				<!-- Email: email input -->
+				<tr>
+					<td><label for="email">Email Address *</label></td>
+					<td><input type="email" id="email" name="email" required></td>
+				</tr>
+
+				<!-- Password: password input -->
+				<tr>
+					<td><label for="password">Password *</label></td>
+					<td><input type="password" id="password" name="password" required></td>
+				</tr>
+
+				<!-- Gender: radio buttons -->
+				<tr>
+					<td>Gender *</td>
+					<td>
+						<input type="radio" id="male" name="gender" value="male">
+						<label for="male">Male</label>
+						<input type="radio" id="female" name="gender" value="female">
+						<label for="female">Female</label>
+					</td>
+				</tr>
+
+				<!-- Course: dropdown list -->
+				<tr>
+					<td><label for="course">Course *</label></td>
+					<td>
+						<select id="course" name="course">
+							<option value="">-- Select your course --</option>
+							<option>Certificate in Information Technology</option>
+							<option>Diploma in Computer Science</option>
+							<option>Diploma in Business Management</option>
+							<option>Diploma in Electrical Engineering</option>
+							<option>Diploma in Environmental Science</option>
+						</select>
+					</td>
+				</tr>
+
+				<!-- Preferred Club: dropdown list -->
+				<tr>
+					<td><label for="club">Preferred Club *</label></td>
+					<td>
+						<select id="club" name="club">
+							<option value="">-- Select a club --</option>
+							<option>ICT and Programming Club</option>
+							<option>Robotics and Innovation Club</option>
+							<option>Environmental Conservation Club</option>
+							<option>Business and Entrepreneurship Club</option>
+						</select>
+					</td>
+				</tr>
+
+				<!-- Interests: checkboxes -->
+				<tr>
+					<td>Interests</td>
+					<td>
+						<input type="checkbox" id="coding" name="interests" value="coding">
+						<label for="coding">Coding</label><br>
+						<input type="checkbox" id="robots" name="interests" value="robotics">
+						<label for="robots">Robotics</label><br>
+						<input type="checkbox" id="nature" name="interests" value="environment">
+						<label for="nature">Environment</label><br>
+						<input type="checkbox" id="business" name="interests" value="business">
+						<label for="business">Business</label>
+					</td>
+				</tr>
+
+				<!-- Additional Information: textarea -->
+				<tr>
+					<td><label for="info">Additional Information</label></td>
+					<td><textarea id="info" name="info" rows="5" cols="35"></textarea></td>
+				</tr>
+
+				<!-- Submit and Reset buttons -->
+				<tr>
+					<td></td>
+					<td>
+						<input type="submit" value="Submit" class="btn">
+						<input type="reset" value="Clear Form" class="btn btn-clear">
+					</td>
+				</tr>
+
+			</table>
+		</form>
+	</div>
+
+	<!-- ===== FOOTER ===== -->
+	<div id="footer">
+		<p><b>Contact Us</b></p>
+		<p>Email: clubs@institution.ac.ke | Phone: 0712 345 678</p>
+		<p>Student Centre, Main Campus</p>
+		<p>&copy; 2026 Student Club Portal</p>
+	</div>
+
+</div>
+
+</body>
+</html>
